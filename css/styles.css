@@ -1,0 +1,84 @@
+:root{
+    --bg:#1e1e2f;
+    --card:#27293d;
+    --primary:#00ffaa;
+    --text:#fff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    padding:20px
+}
+
+h1{
+    margin-bottom:20px
+}
+
+.btn{
+    padding:8px 16px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:14px
+}
+
+.primary{
+    background:var(--primary);
+    color:#000
+}
+
+.secondary{
+    background:#666;
+    color:#fff
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:var(--card)
+}
+
+th,td{
+    padding:10px;
+    text-align:left
+}
+
+#modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    display:flex;
+    align-items:center;
+    justify-content:center
+}
+
+#modal form{
+    background:var(--card);
+    padding:30px;
+    border-radius:8px;
+    display:grid;
+    gap:12px;width:300px
+}
+
+.hidden{
+    display:none !important
+}
+
+.login{
+    max-width:300px;
+    margin:100px auto;
+    background:var(--card);
+    padding:30px;
+    border-radius:8px;
+    display:grid;
+    gap:12px
+}
